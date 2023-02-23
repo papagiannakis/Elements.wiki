@@ -11,7 +11,7 @@
 | Graph Neural Network Connection | ML/DL | In progress |
 | Parallelism | optimization |
 | Ambient Occlusion | shadows |
-| selecting objects (ability, bounding box appearing) | new feature |
+| selecting objects (ability, bounding box appearing) | new feature | Assigned |
 | Update “old” imgui” with alternative | enchancement |
 | Connection with VR via pyopenxr | VR |
 | Object join/clipping/grouping/manipulation | new feature |
@@ -21,8 +21,8 @@
 | Precomputed Radiance Transfer | rendering |
 | bounding boxes | new feature |
 | prettify imgui | house cleaning |
-| show a small sphere where the light is | lights |
-| gravity, collision | physics |
+| show a small sphere where the light is | lights | Assigned |
+| gravity, collision | physics | Assigned |
 | Imgui editor for scene-manipulation | new feature |
 | Soft-bodies simulation | physics |
 | Orange book Examples | examples |
@@ -30,7 +30,7 @@
 | Architecture of a house | examples |
 | Bezier Lines, Bezier Surfaces, Line Fitting, Curve Fitting | math |
 | Raytracing | rendering |
-| Point Cloud to Mesh | math |
+| Point Cloud to Mesh | math | Assigned |
 | Keyboard Input framework | enhancement |
 | Network Layer | networking | 
 | Antialiasing | rendering |
