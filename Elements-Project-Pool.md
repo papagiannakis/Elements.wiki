@@ -1,14 +1,14 @@
-| Subject | Area |
-|---------|------|
-| shadow maps | shadows |
-| Textures | textures |
-| moving the scene via mouse | new feature
+| Subject | Area | Status |
+|---------|------|--------|
+| shadow maps | shadows | |
+| Textures | textures | In progress |
+| moving the scene via mouse | new feature | 
 | code cleaning: verbose mode on/off toggle | house cleaning |
 | Fix Obj Importer | enhancement |
 | Proper Data Visualization from svc files | new feature |
-| Geometric Algebra | math |
-| Model Animation (Initial) | rendering |
-| Graph Neural Network Connection | ML/DL |
+| Geometric Algebra | math | In progress |
+| Model Animation (Initial) | rendering | In progress |
+| Graph Neural Network Connection | ML/DL | In progress |
 | Parallelism | optimization |
 | Ambient Occlusion | shadows |
 | selecting objects (ability, bounding box appearing) | new feature |
@@ -16,7 +16,7 @@
 | Connection with VR via pyopenxr | VR |
 | Object join/clipping/grouping/manipulation | new feature |
 | Model Animation (Complete) | rendering |
-| Faster/simpler System Creation | enchancement |
+| Faster/simpler System Creation | enchancement | In progress |
 | Resizable Windows in Real-Time | enchancement |
 | Precomputed Radiance Transfer | rendering |
 | bounding boxes | new feature |
