@@ -1,0 +1,37 @@
+| Subject | Area |
+|---------|------|
+| shadow maps | shadows |
+| Textures | textures |
+| moving the scene via mouse | new feature
+| code cleaning: verbose mode on/off toggle | house cleaning |
+| Fix Obj Importer | enhancement |
+| Proper Data Visualization from svc files | new feature |
+| Geometric Algebra | math |
+| Model Animation (Initial) | rendering |
+| Graph Neural Network Connection | ML/DL |
+| Parallelism | optimization |
+| Ambient Occlusion | shadows |
+| selecting objects (ability, bounding box appearing) | new feature |
+| Update “old” imgui” with alternative | enchancement |
+| Connection with VR via pyopenxr | VR |
+| Object join/clipping/grouping/manipulation | new feature |
+| Model Animation (Complete) | rendering |
+| Faster/simpler System Creation | enchancement |
+| Resizable Windows in Real-Time | enchancement |
+| Precomputed Radiance Transfer | rendering |
+| bounding boxes | new feature |
+| prettify imgui | house cleaning |
+| show a small sphere where the light is | lights |
+| gravity, collision | physics |
+| Imgui editor for scene-manipulation | new feature |
+| Soft-bodies simulation | physics |
+| Orange book Examples | examples |
+| Computational Geometry Examples | math, examples |
+| Architecture of a house | examples |
+| Bezier Lines, Bezier Surfaces, Line Fitting, Curve Fitting | math |
+| Raytracing | rendering |
+| Point Cloud to Mesh | math |
+| Keyboard Input framework | enhancement |
+| Network Layer | networking | 
+| Antialiasing | rendering |
+| Volume rendering | rendering |
