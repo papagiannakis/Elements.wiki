@@ -7,7 +7,6 @@
 | Fix Obj Importer | enhancement |
 | Proper Data Visualization from svc files | new feature |
 | Geometric Algebra | math | In progress |
-| Model Animation (Initial) | rendering | In progress |
 | Graph Neural Network Connection | ML/DL | In progress |
 | Parallelism | optimization |
 | Ambient Occlusion | shadows |
@@ -16,7 +15,7 @@
 | Connection with VR via pyopenxr | VR |
 | Object join/clipping/grouping/manipulation | new feature |
 | Complete Model Animation | rendering |
-| Partial Model Animation | rendering | Completed |
+| Partial Model Animation | rendering | In progress |
 | Faster/simpler System Creation | enchancement | In progress |
 | Resizable Windows in Real-Time | enchancement | 
 | Precomputed Radiance Transfer | rendering |
