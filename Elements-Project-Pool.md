@@ -1,8 +1,8 @@
 | Subject | Area | Status |
 |---------|------|--------|
-| shadow maps | shadows | |
+| shadow maps | shadows | Assigned |
 | Textures | textures | In progress |
-| moving the scene via mouse | new feature | 
+| moving the scene via mouse | new feature | Assigned |
 | code cleaning: verbose mode on/off toggle | house cleaning |
 | Fix Obj Importer | enhancement |
 | Proper Data Visualization from svc files | new feature |
@@ -17,10 +17,10 @@
 | Object join/clipping/grouping/manipulation | new feature |
 | Model Animation (Complete) | rendering |
 | Faster/simpler System Creation | enchancement | In progress |
-| Resizable Windows in Real-Time | enchancement |
+| Resizable Windows in Real-Time | enchancement | 
 | Precomputed Radiance Transfer | rendering |
 | bounding boxes | new feature |
-| prettify imgui | house cleaning |
+| prettify imgui | house cleaning | Assigned |
 | show a small sphere where the light is | lights | Assigned |
 | gravity, collision | physics | Assigned |
 | Imgui editor for scene-manipulation | new feature |
