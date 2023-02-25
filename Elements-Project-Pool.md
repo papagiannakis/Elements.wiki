@@ -19,9 +19,9 @@
 | Faster/simpler System Creation | enchancement | In progress |
 | Resizable Windows in Real-Time | enchancement | 
 | Precomputed Radiance Transfer | rendering |
-| bounding boxes | new feature |
+| bounding boxes | new feature | Assigned |
 | prettify imgui | house cleaning | Assigned |
-| show a small sphere where the light is | lights | Assigned |
+| show a small sphere where the light is | lights |
 | gravity, collision | physics | Assigned |
 | Imgui editor for scene-manipulation | new feature |
 | Soft-bodies simulation | physics |
