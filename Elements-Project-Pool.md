@@ -15,7 +15,8 @@
 | Update “old” imgui” with alternative | enchancement |
 | Connection with VR via pyopenxr | VR |
 | Object join/clipping/grouping/manipulation | new feature |
-| Model Animation (Complete) | rendering |
+| Complete Model Animation | rendering |
+| Partial Model Animation | rendering | Completed |
 | Faster/simpler System Creation | enchancement | In progress |
 | Resizable Windows in Real-Time | enchancement | 
 | Precomputed Radiance Transfer | rendering |
@@ -35,3 +36,4 @@
 | Network Layer | networking | 
 | Antialiasing | rendering |
 | Volume rendering | rendering |
+| Support for pixar USD (universal scene description) | new feature | 
