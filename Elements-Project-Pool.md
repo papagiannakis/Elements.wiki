@@ -36,3 +36,4 @@
 | Antialiasing | rendering |
 | Volume rendering | rendering |
 | Support for pixar USD (universal scene description) | new feature | 
+| Obj to USD| enhance | 
