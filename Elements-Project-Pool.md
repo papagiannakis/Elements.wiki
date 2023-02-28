@@ -12,13 +12,13 @@
 | Ambient Occlusion | shadows | Assigned |
 | selecting objects (ability, bounding box appearing) | new feature | Assigned |
 | Update “old” imgui” with alternative | enchancement |
-| Connection with VR via pyopenxr | VR |
+| Connection with VR via pyopenxr | VR | Assigned |
 | Object join/clipping/grouping/manipulation | new feature |
-| Complete Model Animation | rendering |
+| Complete Model Animation | rendering | Assigned |
 | Partial Model Animation | rendering | In progress |
 | Faster/simpler System Creation | enchancement | In progress |
-| Resizable Windows in Real-Time | enchancement | 
-| Precomputed Radiance Transfer | rendering |
+| Resizable Windows in Real-Time | enchancement | Assigned |
+| Precomputed Radiance Transfer | rendering | Assigned |
 | bounding boxes | new feature | Assigned |
 | prettify imgui | house cleaning | Assigned |
 | show a small sphere where the light is | lights |
@@ -35,5 +35,6 @@
 | Network Layer | networking | 
 | Antialiasing | rendering |
 | Volume rendering | rendering |
-| Support for pixar USD (universal scene description) | new feature | 
-| Obj to USD| enhance | 
+| Support for pixar USD (universal scene description) | new feature | Assigned |
+| Obj to USD| enhance | Assigned |
+| Skeletal Animation System via USD (USDskel)| enhance| Assigned |
