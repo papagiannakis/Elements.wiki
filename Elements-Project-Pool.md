@@ -8,8 +8,8 @@
 | Proper Data Visualization from svc files | new feature |
 | Geometric Algebra | math | In progress |
 | Graph Neural Network Connection | ML/DL | In progress |
-| Parallelism | optimization |
-| Ambient Occlusion | shadows |
+| Parallelism | optimization | Assigned |
+| Ambient Occlusion | shadows | Assigned |
 | selecting objects (ability, bounding box appearing) | new feature | Assigned |
 | Update “old” imgui” with alternative | enchancement |
 | Connection with VR via pyopenxr | VR |
@@ -29,7 +29,7 @@
 | Computational Geometry Examples | math, examples |
 | Architecture of a house | examples |
 | Bezier Lines, Bezier Surfaces, Line Fitting, Curve Fitting | math |
-| Raytracing | rendering |
+| Raytracing | rendering | Assigned |
 | Point Cloud to Mesh | math | Assigned |
 | Keyboard Input framework | enhancement |
 | Network Layer | networking | 
