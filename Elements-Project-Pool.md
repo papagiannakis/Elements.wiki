@@ -1,40 +1,42 @@
 | Subject | Area | Status |
 |---------|------|--------|
-| shadow maps | shadows | Assigned |
-| Textures | textures | In progress |
-| moving the scene via mouse | new feature | Assigned |
-| code cleaning: verbose mode on/off toggle | house cleaning |
-| Fix Obj Importer | enhancement |
-| Proper Data Visualization from svc files | new feature |
+| Ambient Occlusion | shadows | Assigned |
+| Antialiasing | rendering |
+| Architecture of a house | examples |
+| Bezier Lines| math | Assigned |
+| Bezier Surfaces, Line Fitting, Curve Fitting | math |
+| Bounding boxes | new feature | Assigned |
+| Code cleaning: verbose mode on/off toggle | house cleaning |
+| Complete Model Animation | rendering | Assigned |
+| Computational Geometry Examples | math, examples |
+| Connection with VR via pyopenxr | VR | Assigned |
+| Faster/simpler System Creation | enchancement | In progress |
+| Fix Obj Importer | enhancement | Assigned |
+| Function Plotting | math | Assigned |
 | Geometric Algebra | math | In progress |
 | Graph Neural Network Connection | ML/DL | In progress |
-| Parallelism | optimization | Assigned |
-| Ambient Occlusion | shadows | Assigned |
-| selecting objects (ability, bounding box appearing) | new feature | Assigned |
-| Update “old” imgui” with alternative | enchancement |
-| Connection with VR via pyopenxr | VR | Assigned |
-| Object join/clipping/grouping/manipulation | new feature |
-| Complete Model Animation | rendering | Assigned |
-| Partial Model Animation | rendering | In progress |
-| Faster/simpler System Creation | enchancement | In progress |
-| Resizable Windows in Real-Time | enchancement | Assigned |
-| Precomputed Radiance Transfer | rendering | Assigned |
-| bounding boxes | new feature | Assigned |
-| prettify imgui | house cleaning | Assigned |
-| show a small sphere where the light is | lights |
-| gravity, collision | physics | Assigned |
+| Gravity, collision | physics | Assigned |
 | Imgui editor for scene-manipulation | new feature |
-| Soft-bodies simulation | physics |
-| Orange book Examples | examples |
-| Computational Geometry Examples | math, examples |
-| Architecture of a house | examples |
-| Bezier Lines, Bezier Surfaces, Line Fitting, Curve Fitting | math |
-| Raytracing | rendering | Assigned |
-| Point Cloud to Mesh | math | Assigned |
-| Keyboard Input framework | enhancement |
+| Keyboard Input framework | enhancement | Assigned|
+| Moving the scene via mouse | new feature | Assigned |
 | Network Layer | networking | 
-| Antialiasing | rendering |
-| Volume rendering | rendering |
-| Support for pixar USD (universal scene description) | new feature | Assigned |
 | Obj to USD| enhance | Assigned |
+| Object join/clipping/grouping/manipulation | new feature |
+| Orange book Examples | examples |
+| Parallelism | optimization | Assigned |
+| Partial Model Animation | rendering | In progress |
+| Point Cloud to Mesh | math | Assigned |
+| Precomputed Radiance Transfer | rendering | Assigned |
+| Prettify imgui | house cleaning | Assigned |
+| Proper Data Visualization from svc files | new feature |
+| Raytracing | rendering | Assigned |
+| Resizable Windows in Real-Time | enchancement | Assigned |
+| Selecting objects (ability, bounding box appearing) | new feature | Assigned |
+| Shadow maps | shadows | Assigned |
+| Show a small sphere where the light is | lights | Assigned |
 | Skeletal Animation System via USD (USDskel)| enhance| Assigned |
+| Soft-bodies simulation | physics | Assigned |
+| Support for pixar USD (universal scene description) | new feature | Assigned |
+| Textures | textures | In progress |
+| Update “old” imgui” with alternative | enchancement |
+| Volume rendering | rendering |
