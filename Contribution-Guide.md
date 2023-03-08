@@ -5,3 +5,6 @@ each contribution that involves new functionality must fulfil the following requ
 * The code is properly documented via [docstrings](https://peps.python.org/pep-0257/).
 * At least a [unit-test](https://docs.python.org/3/library/unittest.html) for each **new** function/module/class. 
 * All existing tests must pass.
+
+Regarding [pyEEL](https://github.com/papagiannakis/pyEEL), contributions must involve a list of the 
+packages that must be installed in the respective kernel for the notebook to run.
