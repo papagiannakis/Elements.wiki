@@ -8,7 +8,8 @@
 | Bounding boxes | new feature | Assigned |
 | Code cleaning: verbose mode on/off toggle | house cleaning |
 | Complete Model Animation | rendering | Assigned |
-| Computational Geometry Examples | math, examples |
+| Computational Geometry Examples | math, examples | 
+| Computational Geometry Example: 2D/3D Voronoi | math, examples | Assigned |
 | Connection with VR via pyopenxr | VR | Assigned |
 | Faster/simpler System Creation | enchancement | In progress |
 | Fix Obj Importer | enhancement | Assigned |
@@ -21,7 +22,7 @@
 | Moving the scene via mouse | new feature | Assigned |
 | Network Layer | networking | 
 | Obj to USD| enhance | Assigned |
-| Object join/clipping/grouping/manipulation | new feature |
+| Object join/clipping/grouping/manipulation | new feature | Assigned |
 | Orange book Examples | examples |
 | Parallelism | optimization | Assigned |
 | Partial Model Animation | rendering | In progress |
@@ -39,4 +40,4 @@
 | Support for pixar USD (universal scene description) | new feature | Assigned |
 | Textures | textures | In progress |
 | Update “old” imgui” with alternative | enchancement |
-| Volume rendering | rendering |
+| Volume rendering | rendering | Assigned |
