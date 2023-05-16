@@ -1,6 +1,6 @@
 | Subject | Area | Status |
 |---------|------|--------|
-| Ambient Occlusion | shadows | Assigned |
+| Ambient Occlusion | shadows | |
 | Antialiasing | rendering |
 | Architecture of a house | examples |
 | Bezier Lines| math | Assigned |
@@ -24,13 +24,13 @@
 | Obj to USD| enhance | Assigned |
 | Object join/clipping/grouping/manipulation | new feature | Assigned |
 | Orange book Examples | examples |
-| Parallelism | optimization | Assigned |
+| Parallelism | optimization | |
 | Partial Model Animation | rendering | In progress |
 | Point Cloud to Mesh | math | Assigned |
 | Precomputed Radiance Transfer | rendering | Assigned |
 | Prettify imgui | house cleaning | Assigned |
 | Proper Data Visualization from svc files | new feature |
-| Raytracing | rendering | Assigned |
+| Raytracing | rendering | |
 | Resizable Windows in Real-Time | enchancement | Assigned |
 | Selecting objects (ability, bounding box appearing) | new feature | Assigned |
 | Shadow maps | shadows | Assigned |
