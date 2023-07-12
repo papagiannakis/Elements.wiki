@@ -28,7 +28,6 @@
 | Resizable Windows in Real-Time | enchancement | Assigned |
 | Selecting objects (ability, bounding box appearing) | new feature | Assigned |
 | Shadow maps | shadows | Assigned |
-| Show a small sphere where the light is | lights | 
 | Skeletal Animation System via USD (USDskel)| enhance| Assigned |
 | Soft-bodies simulation | physics | Assigned |
 | Support for pixar USD (universal scene description) | new feature | Partial |
