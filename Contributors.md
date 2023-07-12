@@ -2,10 +2,12 @@
 * Dr. Kamarianakis Manos
 * Dr. Protopsaltis Antonis 
 * Pervolarakis Zack
+* Aggelis Dimitris
 * Zikas Paul
 * Tamiolakis Michael
-* Aggelis Dimitris
 * Geronikolakis Stratos
 * Ziotas Paul
 * Patsoura Irene
 * Kentros Mike
+* Ebach Dominik
+* Wolf Gregor
