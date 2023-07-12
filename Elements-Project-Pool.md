@@ -11,9 +11,6 @@
 | Computational Geometry Example: 3D Voronoi | math, examples |
 | Connection with VR via pyopenxr | VR | Assigned |
 | Faster/simpler System Creation | enhancement | In progress |
-| Function Plotting | math | Assigned |
-| Geometric Algebra | math | In progress |
-| Graph Neural Network Connection | ML/DL | In progress |
 | Gravity, collision | physics | Assigned |
 | Imgui editor for scene-manipulation | new feature |
 | Keyboard Input framework | enhancement | Assigned|
