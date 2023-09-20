@@ -45,19 +45,20 @@ Creating a Conda Environment
 
 We suggest to download the Anaconda package management system to keep your system clean (optional step)
 
-Download the proper [Anaconda python distribution](https://www.anaconda.com/distribution/#download-section) based on your system.
+Download the proper [Anaconda python distribution](https://www.anaconda.com/download) based on your system.
 
 
 Installation
 --------------------------------
 
-Open a new command prompt in visual studio code::
-`Windows shortcut: ctrl+shift+``
-`Mac shortcut:`
+Open a new command prompt in visual studio code:
+
+* Windows shortcut: Ctrl + Shift + \`
+* Mac shortcut: Cmd + Shift + \`
 
 <img width="800" alt="cmd" src="https://github.com/papagiannakis/Elements/assets/13041399/4908124c-93ac-4da0-9a28-b4f197e9704f">
 
-Create a new elements conda environment with the command::
+Create a new elements conda environment with the command:
 
     conda create -n elements python=3.8
 
@@ -150,7 +151,7 @@ In order to contribute to contribute to the Elements package:
 2. Clone your forked repo to your computer.
 3. Install it in editable mode by running:
 
-    pip3 install -e .
+    `pip3 install -e .`
 
   at the directory where the `setup.py` file is located. 
   
