@@ -3,6 +3,9 @@ Installation
 
 These are the instructions that should be followed to get you started with Elements, as we will use it in the context of the HY358 course.
 
+> ⚠️ We strongly recommend using [Anaconda](https://www.anaconda.com/products/individual) for your python environment, as well as 
+> [Visual Studio Code](https://code.visualstudio.com) as your IDE.
+
 OS requirements
 ------------------------------
 
