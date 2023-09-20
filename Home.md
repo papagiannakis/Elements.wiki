@@ -4,3 +4,5 @@ You can find a list of tasks and potential projects [HERE](https://github.com/pa
 In order to contribute, please follow the respective guide [HERE](https://github.com/papagiannakis/Elements/wiki/Contribution-Guide).
 
 A list of contributors can be found [HERE](https://github.com/papagiannakis/Elements/wiki/Contributors).
+
+For Installation Instructions for HY358 students, check [HERE](https://github.com/papagiannakis/Elements/wiki/Installation-Instructions-for-HY358-Students)
