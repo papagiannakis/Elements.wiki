@@ -51,7 +51,9 @@ Download the proper [Anaconda python distribution](https://www.anaconda.com/dist
 Installation
 --------------------------------
 
-Open a new command prompt in visual studio code
+Open a new command prompt in visual studio code,
+Windows shortcut: ctrl+shift+`
+Mac shortcut:
 
 <img width="800" alt="cmd" src="https://github.com/papagiannakis/Elements/assets/13041399/4908124c-93ac-4da0-9a28-b4f197e9704f">
 
