@@ -97,6 +97,10 @@ Click the python version button on the bottom right and select the elements envi
 
 <img width="800" alt="runExample" src="https://github.com/papagiannakis/Elements/assets/13041399/d7f804bd-3218-46e5-a745-18b13ccc3249">
 
+If the elements interpreter is not shown, click refresh to update the list.
+
+<img width="518" alt="image" src="https://github.com/papagiannakis/Elements/assets/17433900/2b3ea506-858f-4415-9b41-32388259f22c">
+
 
 Run the unit Tests
 --------------------------------
