@@ -50,6 +50,9 @@ We suggest to download the Anaconda package management system to keep your syste
 
 Download the proper [Anaconda python distribution](https://www.anaconda.com/download) based on your system.
 
+During the installation procedure make sure that you select "Install for All Users".
+
+<img width="361" alt="InstallForAllUsers" src="https://github.com/papagiannakis/Elements/assets/17433900/0f80e62c-645b-4e2a-a3ef-5c3f3810b247">
 
 Installation
 --------------------------------
