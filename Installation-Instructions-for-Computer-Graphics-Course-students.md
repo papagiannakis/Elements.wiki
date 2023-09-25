@@ -1,7 +1,7 @@
 Installation
 ============
 
-These are the instructions that should be followed to get you started with Elements, as we will use it in the context of the HY358 course.
+These are the instructions that should be followed to get you started with Elements, as we will use it in the context of a Computer Graphics (CG) course.
 
 > ⚠️ We strongly recommend using [Anaconda](https://www.anaconda.com/products/individual) for your python environment, as well as 
 > [Visual Studio Code](https://code.visualstudio.com) as your IDE.
@@ -25,7 +25,7 @@ Clone the Elements repository from [HERE](https://github.com/papagiannakis/Eleme
 
 <img width="800" alt="SCR-20230920-pbsp-2" src="https://github.com/papagiannakis/Elements/assets/13041399/7c5a4bf4-d7d0-452a-b45f-7bb4dc94d115">
 
-Checkout to the `feature\HY358` branch:
+Checkout to the `feature\CG-course` branch:
 
 <img width="200" alt="feature1" src="https://github.com/papagiannakis/Elements/assets/13041399/c6d27476-9dea-4163-a38c-3a54eaa1d3cd">
 
