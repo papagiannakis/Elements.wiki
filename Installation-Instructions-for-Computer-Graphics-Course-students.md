@@ -25,13 +25,13 @@ Clone the Elements repository from [HERE](https://github.com/papagiannakis/Eleme
 
 <img width="800" alt="SCR-20230920-pbsp-2" src="https://github.com/papagiannakis/Elements/assets/13041399/7c5a4bf4-d7d0-452a-b45f-7bb4dc94d115">
 
-Checkout to the `feature\CG-course` branch:
+Checkout to the `feature/CG-course` branch:
 
-<img width="200" alt="feature1" src="https://github.com/papagiannakis/Elements/assets/13041399/c6d27476-9dea-4163-a38c-3a54eaa1d3cd">
+<img width="200" alt="feature1" src="https://github.com/papagiannakis/Elements/assets/13041399/804d3cb4-cb8e-43a8-aac5-0e05a3f543f5">
 
-<img width="400" alt="feature2" src="https://github.com/papagiannakis/Elements/assets/13041399/b499bcbb-c944-4af7-88dc-8110bef952d0">
+<img width="400" alt="feature2" src="https://github.com/papagiannakis/Elements/assets/13041399/83a6f0ea-e40b-42a8-91eb-49aa370be43e">
 
-<img width="200" alt="feature1" src="https://github.com/papagiannakis/Elements/assets/13041399/3fecd7ed-aa0f-402d-9d1b-e67a518223a1">
+<img width="200" alt="feature1" src="https://github.com/papagiannakis/Elements/assets/13041399/7826c6f6-4b63-450f-87e0-83943e6eb4f1">
 
 Visual studio code preparation
 --------------------------------
