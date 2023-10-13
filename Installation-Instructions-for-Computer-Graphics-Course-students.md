@@ -54,8 +54,8 @@ For Windows users, make sure you add Anaconda to the PATH environmental variable
 
 <img width="368" alt="AnacondaPathVariable" src="https://github.com/papagiannakis/Elements/assets/17433900/ba6a0f3c-e05a-4865-85fb-af8f8eef8892">
 
-Installation
---------------------------------
+Creating a new python 3.8 environment
+--------------------------------------------
 
 Open a new command prompt (Ctrl + Shift + \`) in visual studio code:
 
@@ -78,16 +78,6 @@ You may now activate the environment by running:
 >     3. Save and quit.
 >     4. Run ‘source ~/.bashrc’ for the changes to take effect.
 
-Install the needed packages to your elements environment with the following command:
-
-    pip install -e .
-
-
-<img width="800" alt="pipInstall" src="https://github.com/papagiannakis/Elements/assets/13041399/368e6ad6-3f17-4463-85db-2ad83e47fd12">
-
-Your Elements project is now ready!
-
-
 Select the python Interpreter
 --------------------------------
 
@@ -101,6 +91,17 @@ If the elements interpreter is not shown, click refresh to update the list.
 
 <img width="518" alt="image" src="https://github.com/papagiannakis/Elements/assets/17433900/2b3ea506-858f-4415-9b41-32388259f22c">
 
+Installing Elements on your environment
+------------------------------------------------
+
+Install the needed packages to your elements environment with the following command:
+
+    pip install -e .
+
+
+<img width="800" alt="pipInstall" src="https://github.com/papagiannakis/Elements/assets/13041399/368e6ad6-3f17-4463-85db-2ad83e47fd12">
+
+Your Elements project is now ready!
 
 Run the unit Tests
 --------------------------------
