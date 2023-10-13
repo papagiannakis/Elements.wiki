@@ -43,8 +43,8 @@ Download the python extension in your visual studio code
 Open the Elements folder with the visual studio code
 
 
-Creating a Conda Environment
-----------------------------------------
+Installing Anaconda for python environment handling
+-------------------------------------------------------------
 
 We suggest to download the Anaconda package management system to keep your system clean (optional step)
 
