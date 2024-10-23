@@ -25,7 +25,7 @@ Clone the Elements repository from [HERE](https://github.com/papagiannakis/Eleme
 
 <img width="800" alt="SCR-20230920-pbsp-2" src="https://github.com/papagiannakis/Elements/assets/13041399/7c5a4bf4-d7d0-452a-b45f-7bb4dc94d115">
 
-Checkout to the `feature/develop` branch:
+Checkout to the `feature/CG-Course` branch:
 
 <img width="200" alt="feature1" src="https://github.com/papagiannakis/Elements/assets/13041399/804d3cb4-cb8e-43a8-aac5-0e05a3f543f5">
 
