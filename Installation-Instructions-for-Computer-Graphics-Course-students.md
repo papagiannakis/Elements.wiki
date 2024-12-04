@@ -26,12 +26,10 @@ Clone the Elements repository from [HERE](https://github.com/papagiannakis/Eleme
 <img width="800" alt="SCR-20230920-pbsp-2" src="https://github.com/papagiannakis/Elements/assets/13041399/7c5a4bf4-d7d0-452a-b45f-7bb4dc94d115">
 
 Checkout to the `feature/develop` branch:
+<img width="200" alt="checkout1" src="https://github.com/user-attachments/assets/069c1f62-8522-4c89-aa73-01ec01651c72">
 
-<img width="200" alt="feature1" src="https://github.com/papagiannakis/Elements/assets/13041399/804d3cb4-cb8e-43a8-aac5-0e05a3f543f5">
+<img width="400" alt="checkout2" src="https://github.com/user-attachments/assets/f289696f-802a-4d2c-9e82-b79cecad94f1">
 
-<img width="400" alt="feature2" src="https://github.com/papagiannakis/Elements/assets/13041399/83a6f0ea-e40b-42a8-91eb-49aa370be43e">
-
-<img width="200" alt="feature1" src="https://github.com/papagiannakis/Elements/assets/13041399/7826c6f6-4b63-450f-87e0-83943e6eb4f1">
 
 Visual studio code preparation
 --------------------------------
