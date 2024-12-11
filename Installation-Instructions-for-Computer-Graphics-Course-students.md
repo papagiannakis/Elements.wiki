@@ -27,7 +27,8 @@ Clone the Elements repository from [HERE](https://github.com/papagiannakis/Eleme
 
 Checkout to the `feature/develop` branch:
 
-<img width="200" alt="checkout1" src="https://github.com/user-attachments/assets/069c1f62-8522-4c89-aa73-01ec01651c72">
+<img width="400" alt="checkout1" src="https://github.com/user-attachments/assets/381d2fb7-58b8-4f2c-986f-965d0a82c08e">
+
 
 <img width="400" alt="checkout2" src="https://github.com/user-attachments/assets/f289696f-802a-4d2c-9e82-b79cecad94f1">
 
