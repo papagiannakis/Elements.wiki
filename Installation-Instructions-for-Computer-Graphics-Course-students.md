@@ -54,7 +54,7 @@ For Windows users, make sure you add Anaconda to the PATH environmental variable
 
 <img width="368" alt="AnacondaPathVariable" src="https://github.com/papagiannakis/Elements/assets/17433900/ba6a0f3c-e05a-4865-85fb-af8f8eef8892">
 
-Creating a new python 3.8 environment
+Creating a new python 3.9 environment
 --------------------------------------------
 
 Open a new command prompt (Ctrl + Shift + \`) in visual studio code:
@@ -63,9 +63,9 @@ Open a new command prompt (Ctrl + Shift + \`) in visual studio code:
 
 Create a new elements conda environment with the command:
 
-    conda create -n elements python=3.8
+    conda create -n elements python=3.9
 
-This creates a new environment, named elements, with a python version 3.8, which is the proper version to run Elements.
+This creates a new environment, named elements, with a python version 3.9, which is the proper version to run Elements.
 
 You may now activate the environment by running:
 
