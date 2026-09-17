@@ -106,7 +106,7 @@ Your Elements project is now ready!
 Run the unit Tests
 --------------------------------
 
-Runnin the included unit tests assures that your installation is proper and complete.
+Running the included unit tests assures that your installation is proper and complete.
 
 Click the unit test icon on the left side panel. You may run a test by clicking the run test button.
 
@@ -116,35 +116,20 @@ Make sure that all the tests run properly.
 
 If the unit tests are **not** visible like the image above do the following
 
-1. Click View>Command Palette
+1. Make sure you have selected the correct interpreter: Click View>Command Palette, Select **Python: Select Interpeter** and choose *Elements* (the 3.9.x environment you have previously created).
 
-2. From the menu that will appear click the option: **Python: Configure Tests**
+2. Configure the tests properly: Click View>Command Palette, Select: **Python: Configure Tests**, select **unittest Standard Python test framework**, Select the **. Root directory** option, Select the **test_*.py** option.
 
-<img width="800" alt="test1" src="https://github.com/papagiannakis/Elements/assets/13041399/e895963e-250e-40a0-8026-5c6b9e810958">
-
-2. Click the option: **unittest Standard Python test framework**
-
-<img width="800" alt="test2" src="https://github.com/papagiannakis/Elements/assets/13041399/78815d3e-4c3b-4127-a2bc-5e951a031a58">
-
-
-3. Select the **Elements** option
-
-<img width="800" alt="test3" src="https://github.com/papagiannakis/Elements/assets/13041399/c2d23173-ac08-49ca-ac59-0d23af5deb7c">
-
-4. Select the **test_*.py** option
-
-<img width="800" alt="test4" src="https://github.com/papagiannakis/Elements/assets/13041399/05c63184-06d4-42fb-aa40-1091e99db84e">
-
-The unit tests will appear in the list on the left panel
+The unit tests should appear in the list on the left panel!
 
 Run the examples
 --------------------------------
 
 Now let's run some Elements examples.
 
-Navigate, e.g., to the **Elements/examples/2.Intermediate** folder and click the **example_9_textures_with_lighting.py** example.
+Navigate, e.g., to the **examples/B.Introductory** folder and click the **example_B5_cube_free_fly** example.
 
-Then, press the F5 button to run the example
+Then, press small play button on the top right of the file (or usually the F5 button) to run the example
 
 <img width="800" alt="rotatingCube" src="https://github.com/papagiannakis/Elements/assets/13041399/b75662eb-7452-4a50-807d-bff35dc72bf5">
 
