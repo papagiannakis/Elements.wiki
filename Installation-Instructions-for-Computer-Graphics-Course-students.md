@@ -116,9 +116,9 @@ Make sure that all the tests run properly.
 
 If the unit tests are **not** visible like the image above do the following
 
-1. Make sure you have selected the correct interpreter: Click View>Command Palette, Select **Python: Select Interpeter** and choose *Elements* (the 3.9.x environment you have previously created).
+1. Make sure you have selected the correct interpreter: Click View>Command Palette, select **Python: Select Interpeter** and choose **Elements** (the 3.9.x environment you have previously created).
 
-2. Configure the tests properly: Click View>Command Palette, Select: **Python: Configure Tests**, select **unittest Standard Python test framework**, Select the **. Root directory** option, Select the **test_*.py** option.
+2. Configure the tests properly: Click View>Command Palette again, select: **Python: Configure Tests**, select **unittest**, select the **. Root directory** option, and finally select the **test_*.py** option.
 
 The unit tests should appear in the list on the left panel!
 
@@ -129,11 +129,7 @@ Now let's run some Elements examples.
 
 Navigate, e.g., to the **examples/B.Introductory** folder and click the **example_B5_cube_free_fly** example.
 
-Then, press small play button on the top right of the file (or usually the F5 button) to run the example
-
-<img width="800" alt="rotatingCube" src="https://github.com/papagiannakis/Elements/assets/13041399/b75662eb-7452-4a50-807d-bff35dc72bf5">
-
-The rotating cube should appear!
+Then, press small play button on the top right of the file (or usually the F5 button) to run the example.
 
 Contributing to the Elements project
 ---------------------------------------
