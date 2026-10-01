@@ -91,6 +91,8 @@ If the elements interpreter is not shown, click refresh to update the list.
 
 <img width="518" alt="image" src="https://github.com/papagiannakis/Elements/assets/17433900/2b3ea506-858f-4415-9b41-32388259f22c">
 
+Sometimes, you may need to restart VSCode to refresh the list of environments!
+
 Installing Elements on your environment
 ------------------------------------------------
 
