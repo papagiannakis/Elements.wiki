@@ -1,7 +1,7 @@
 Installation
 ============
 
-These are the instructions that should be followed to get you started with Elements, as we will use it in the context of a Computer Graphics (CG) course.
+These are the instructions that should be followed to get you started with Elements.
 
 > ⚠️ We strongly recommend using [Anaconda](https://www.anaconda.com/products/individual) for your python environment, as well as 
 > [Visual Studio Code](https://code.visualstudio.com) as your IDE.
