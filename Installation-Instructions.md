@@ -85,7 +85,7 @@ Select the python Interpreter
 
 Click the python version button on the bottom right and select the elements environment we created.
 
-<img width="800" alt="runExample" src="https://github.com/papagiannakis/Elements/assets/13041399/d7f804bd-3218-46e5-a745-18b13ccc3249">
+<img width="800" alt="select elements interpreter" src="https://github.com/user-attachments/assets/997827c6-a49c-4c9a-b0a8-45e6cf59f16f" />
 
 If the elements interpreter is not shown, click refresh to update the list.
 
